@@ -69,7 +69,7 @@ def load_bin(path: Path) -> Any:
 
 @validate_call
 def get_size(path: Path) -> str:
-    size_in_kb = round(path.state().st_size / 1024)
+    size_in_kb = round(path.stat().st_size / 1024)
     return f"~ {size_in_kb} KB"
 
 @validate_call
